@@ -1,0 +1,23 @@
+1- Extract the Files:
+
+ - Extract the downloaded .zip file to a folder on your computer.
+  
+2- Open Chrome:
+
+- Launch Google Chrome and navigate to chrome://extensions.  
+
+
+3-  Enable Developer Mode:
+
+- Toggle the Developer mode switch on the top right corner of the extensions page.
+
+
+
+4-  Load Unpacked:
+
+   Click on the Load unpacked button and select the folder where you extracted the extension files.
+  
+
+5-  Confirm Installation:
+
+-  Your extension should now be installed and visible in the extensions list.

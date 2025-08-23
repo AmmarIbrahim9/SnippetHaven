@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Snippet Finder</title>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f5f5f5;
+            padding: 20px;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+
+        h3 {
+            text-align: center;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        #search {
+            width: calc(100% - 16px);
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        #search-btn, #show-saved-btn {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+            margin-top: 10px;
+        }
+
+        #search-btn:hover, #show-saved-btn:hover {
+            background-color: #0056b3;
+        }
+
+        #results {
+            margin-top: 15px;
+            max-height: 300px;
+            overflow-y: auto;
+        }
+
+        .snippet {
+            background-color: white;
+            margin: 8px 0;
+            padding: 12px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s ease;
+        }
+
+        .snippet:hover {
+            transform: translateY(-3px);
+        }
+
+        .snippet pre {
+            margin: 0;
+            font-family: 'Courier New', monospace;
+            background-color: #f9f9f9;
+            padding: 8px;
+            border-radius: 5px;
+            max-height: 150px;
+            overflow: auto;
+            white-space: pre-wrap;
+        }
+
+        .actions {
+            margin-top: 8px;
+            text-align: right;
+        }
+
+        .save-btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            font-size: 14px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .save-btn:hover {
+            background-color: #218838;
+        }
+
+        /* New styles for links */
+        a {
+            text-decoration: none;
+            color: #007BFF; /* Link color */
+            font-weight: bold;
+            position: relative;
+            padding: 4px 8px;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        a:hover {
+            background-color: #e7f1ff; /* Light background on hover */
+            color: #0056b3; /* Darker link color on hover */
+        }
+
+        a::after {
+            content: '';
+            display: block;
+            width: 100%;
+            height: 2px;
+            background: #007BFF; /* Link underline color */
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+
+        a:hover::after {
+            transform: scaleX(1); /* Scale underline on hover */
+        }
+    </style>
+</head>
+<body>
+    <h3>Code Snippet Finder</h3>
+    <input type="text" id="search" placeholder="Search for snippets...">
+    <button id="search-btn">Search</button>
+    <button id="show-saved-btn">Show Saved</button>
+
+    <div id="results">
+        <div class="snippet">
+            <pre>console.log('Hello, world! :D');</pre>
+            <div class="actions">
+                <a href="#" class="save-btn">Save</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "SnippetHaven",
+    "description":"SnippetHaven is a simple and efficient Chrome extension that helps you quickly find and manage your code snippets. Save time and boost productivity by easily accessing your frequently used code from a handy popup.",
+    "version": "1.0",
+    "permissions": [
+        "storage"
+    ],
+    "action": {
+        "default_popup": "popup.html"
+    },
+    "icons": {
+        "16": "icons/16.png",
+        "48": "icons/48.png",
+        "128": "icons/128.png"
+    }
+}
