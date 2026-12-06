@@ -35,9 +35,3 @@ The Gist search fetches the public Gists feed and filters it in the browser by f
 ## Screenshots
 
 Screenshots to be added.
-
-## Known limitations
-
-- There is no `package.json` and no test setup in the repo.
-- The Gist search is basic: it fetches the public Gists feed and filters locally.
-- `popup.html` and the `icons/` folder were not reviewed here.
